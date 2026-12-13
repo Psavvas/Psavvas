@@ -2,7 +2,7 @@
 
 ### A passionate self-driven learner
 
-- 🔭 I'm currently working on **building a Windows app that will sync to Apple Reminders, allowing reminders to be view and modified from a beautiful app and not a terrible website.**
+- 🔭 I'm currently working on **building [Reminders for Windows](remindersforwindows.paulsavvas.com), an app that directly syncs to Apple Reminders from Windows.**
 
 - 🌱 I'm currently learning **Postgres SQL and Next.js.**
 
